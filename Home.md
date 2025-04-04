@@ -1,3 +1,5 @@
+## Plans
+
 1. Add contact editing
 2. Add contact deletion - done
 3. Add contact search
